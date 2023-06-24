@@ -9,4 +9,4 @@ Given the fact that we replay the modular BNA on all the cities that currently e
 | Valencia      | -             | Spain   |         | An non-US city with a very good bike network.                                                                               |
 | Washington    | DC            | USA     |         | A very multi-modal city which is often recommended in PostGIS tutorial due to its completeness.                             |
 | Crested Butte | Colorado      | USA     |         | The city has a space in its name                                                                                            |
-| Rio Rancho    | New Mexico    | USA     |         | The city and the state have a space in their names                                                                          |
+| Santa Rosa   | New Mexico    | USA     |         | The city and the state have a space in their names                                                                          |
