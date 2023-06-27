@@ -1,5 +1,14 @@
 Given the fact that we replay the modular BNA on all the cities that currently exist in the City Ratings, we decided to look for some cities with relevant features to validate the new design/component of the modular BNA.
 
+## Sizes
+
+- 🔵 XS: runs under 5 min
+- 🟢 S: runs under 15 min
+- 🟡 M: runs under 60 min
+- 🟠 L: runs under 180 min (1/8 day)
+- 🔴 XL: runs under 360 min (1/4 day)
+- 🟣 XXL: runs under 720 min (1/2 day)
+
 ## Sample cities
 
 | Size | City          | State         | Country | Compare | Reason                                                                                                                      | Duration |
