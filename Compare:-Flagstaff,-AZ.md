@@ -1,0 +1,22 @@
+| score_id                                 | modular | original | delta |
+|------------------------------------------|---------|----------|-------|
+| people                                   | 30.23   | 51.59    | -2136 |
+| opportunity_employment                   | 20.92   | 43.03    | -2211 |
+| opportunity_k12_education                | 26.92   | 44.06    | -1714 |
+| opportunity_technical_vocational_college | 29.55   | 36.82    | -727  |
+| opportunity_higher_education             | 30.42   | 44.98    | -1456 |
+| opportunity                              | 25.78   | 43.16    | -1738 |
+| core_services_doctors                    | 22.77   | 29.79    | -702  |
+| core_services_dentists                   | 4.62    | 20.85    | -1623 |
+| core_services_hospitals                  | 12.7    | 27.78    | -1508 |
+| core_services_pharmacies                 | 0.27    | 0.28     | -1    |
+| core_services_grocery                    | 16.78   | 32.63    | -1585 |
+| core_services_social_services            | 5.17    | 5.75     | -58   |
+| core_services                            | 12.55   | 22.65    | -1010 |
+| retail                                   | 22.3    | 31.51    | -921  |
+| recreation_parks                         | 40.38   | 61.99    | -2161 |
+| recreation_trails                        | 38.52   | 69.98    | -3146 |
+| recreation_community_centers             | 16.18   | 26.72    | -1054 |
+| recreation                               | 33.68   | 55.97    | -2229 |
+| transit                                  | 4.28    | 33.17    | -2889 |
+| overall_score                            | 21.24   | 39.0     | -1776 |
