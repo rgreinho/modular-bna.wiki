@@ -1,4 +1,4 @@
-Given the fact that we replay the modular BNA on all the cities that currently exist in the City Ratings, we decided to look for some cities with relevant features to validate the new design/component of the modular BNA.
+Given the fact that we cannot replay the modular BNA on all the cities that currently exist in the City Ratings, we decided to look for some cities with relevant features to validate the new design/component of the modular BNA.
 
 ## Sizes
 
