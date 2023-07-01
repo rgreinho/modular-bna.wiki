@@ -23,7 +23,7 @@ All the tests in this suite should be of size XS(🔵) or S(🟢).
 | 04 |  | Cañon City | Colorado | 🇺🇸 | 🚧 | Letter w/ tilde. |  |
 | 05 | 🔵 | Crested Butte | Colorado | 🇺🇸 | ✅ | The city has a space in its name. | 00:04:15 |
 | 06 | 🔵 | Santa Rosa | New Mexico | 🇺🇸 | ✅ | The city and the state have a space in their names. | 00:02:51 |
-| 07 |  | L'Ancienne-Lorette | Québec | 🇨🇦 | 🚧 | Apostrophe and punctuation in name. |  |
+| 07 |  | L'Ancienne-Lorette | Québec | 🇨🇦 | 🚧 | Apostrophe, dash, accent in name. |  |
 | 08 |  | St. Louis Park | Minesota | 🇺🇸 | 🚧 | Punctuation in name. |  |
 | 09 |  | Chambéry | - | 🇫🇷 | 🚧 | Accented letter. |  |
 | 10 |  | Arcata | California | 🇺🇸 | 🚧 | Has two disconnected polygons for city boundary. |  |
