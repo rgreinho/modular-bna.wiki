@@ -9,22 +9,31 @@ Given the fact that we replay the modular BNA on all the cities that currently e
 - 🔴 XL: runs under 360 min (1/4 day)
 - 🟣 XXL: runs under 720 min (1/2 day)
 
-## Sample cities
+## Main test suite
 
-| Size | City | State | Country | Compare | Reason | Duration |
-|:-:|---|---|:-:|:-:|---|---|
-| 🔵 | Provincetown | Massachusetts | 🇺🇸 | ✅ | This is the US city with the highest score in the city rating. It is also small enough to run the tests in a few minutes. | 00:04:35 |
-| 🟡 | Flagstaff | Arizona | 🇺🇸 | ❌ | It was part of our initial test suite. Small enough, but quite complete. | 00:34:17 |
-| 🔴 | Valencia | - | 🇪🇸 | ❌ | A non-US city with a fantastic bike network. | 04:16:07 |
-| 🟣 | Washington | DC | 🇺🇸 | 🚧 | A very multi-modal city which is often recommended in PostGIS tutorials due to its completeness. Also it is not a "true" US state, therefore it is another edge case. | 08:00:00+ |
-| 🔵 | Crested Butte | Colorado | 🇺🇸 | ✅ | The city has a space in its name. | 00:04:15 |
-| 🔵 | Santa Rosa | New Mexico | 🇺🇸 | ✅ | The city and the state have a space in their names. | 00:02:51 |
-|  | L'Ancienne-Lorette | Québec | 🇨🇦 | 🚧 | Apostrophe and punctuation in name. |  |
-|  | St. Louis Park | Minesota | 🇺🇸 | 🚧 | Punctuation in name. |  |
-|  | Chambéry | - | 🇫🇷 | 🚧 | Accented letter. |  |
-|  | Arcata | California | 🇺🇸 | 🚧 | Has two disconnected polygons for city boundary. |  |
-| 🔵 | Rehoboth Beach | Deleware | 🇺🇸 | ❌ | Contains ocean within city boundary so would interact with `water blocks` census file. | 0:02:56 |
-|  | Orange | New South Wales | 🇦🇺 | 🚧 | Australia has unusual ways of defining city boundaries, so alignment w/ OpenStreetMap named areas could be a challenge. |  |
-|  | Cañon City | Colorado | 🇺🇸 | 🚧 | Letter w/ tilde. |  |
+This is the main test suite that is used by the developers to validate the changes in a reasonable amount of time. 
 
+All the tests in this suite should be of size XS(🔵) or S(🟢).
 
+| # | Size | City | State | Country | Compare | Reason | Duration |
+|:-:|:-:|---|---|:-:|:-:|---|---|
+| 01 | 🔵 | Provincetown | Massachusetts | 🇺🇸 | ✅ | This is the US city with the highest score in the city rating. It is also small enough to run the tests in a few minutes. | 00:04:35 |
+| 02 |  | Orange | New South Wales | 🇦🇺 | 🚧 | Australia has unusual ways of defining city boundaries, so alignment w/ OpenStreetMap named areas could be a challenge. |  |
+| 03 | 🔵 | Rehoboth Beach | Deleware | 🇺🇸 | ❌ | Contains ocean within city boundary so would interact with `water blocks` census file. | 0:02:56 |
+| 04 |  | Cañon City | Colorado | 🇺🇸 | 🚧 | Letter w/ tilde. |  |
+| 05 | 🔵 | Crested Butte | Colorado | 🇺🇸 | ✅ | The city has a space in its name. | 00:04:15 |
+| 06 | 🔵 | Santa Rosa | New Mexico | 🇺🇸 | ✅ | The city and the state have a space in their names. | 00:02:51 |
+| 07 |  | L'Ancienne-Lorette | Québec | 🇨🇦 | 🚧 | Apostrophe and punctuation in name. |  |
+| 08 |  | St. Louis Park | Minesota | 🇺🇸 | 🚧 | Punctuation in name. |  |
+| 09 |  | Chambéry | - | 🇫🇷 | 🚧 | Accented letter. |  |
+| 10 |  | Arcata | California | 🇺🇸 | 🚧 | Has two disconnected polygons for city boundary. |  |
+
+## Other sample cities
+
+These cities are also interesting, but were removed from the main test suite due to a (very) long processing time. They will however be part of another test suite.
+
+| # | Size | City | State | Country | Compare | Reason | Duration |
+|:-:|:-:|---|---|:-:|:-:|---|---|
+| 01 | 🟣 | Washington | DC | 🇺🇸 | 🚧 | A very multi-modal city which is often recommended in PostGIS tutorials due to its completeness. Also it is not a "true" US state, therefore it is another edge case. | 13:00:00+ |
+| 02 | 🔴 | Valencia | - | 🇪🇸 | ❌ | A non-US city with a fantastic bike network. | 04:16:07 |
+| 03 | 🟡 | Flagstaff | Arizona | 🇺🇸 | ❌ | It was part of our initial test suite. Small enough, but quite complete. | 00:34:17 |
