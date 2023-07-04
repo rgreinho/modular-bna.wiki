@@ -18,15 +18,15 @@ All the tests in this suite should be of size XS(🔵) or S(🟢).
 | # | Size | City | State | Country | Compare | Reason | Duration |
 |:-:|:-:|---|---|:-:|:-:|---|---|
 | 01 | 🔵 | Provincetown | Massachusetts | 🇺🇸 | ✅ | This is the US city with the highest score in the city rating. It is also small enough to run the tests in a few minutes. | 00:04:35 |
-| 02 |  | Orange | New South Wales | 🇦🇺 | 🚧 | Australia has unusual ways of defining city boundaries, so alignment w/ OpenStreetMap named areas could be a challenge. |  |
+| 02 | 🔵 | Orange | New South Wales | 🇦🇺 | 🚧 | Australia has unusual ways of defining city boundaries, so alignment w/ OpenStreetMap named areas could be a challenge. | 0:04:53 |
 | 03 | 🔵 | Rehoboth Beach | Deleware | 🇺🇸 | ❌ | Contains ocean within city boundary so would interact with `water blocks` census file. | 0:02:56 |
-| 04 |  | Cañon City | Colorado | 🇺🇸 | 🚧 | Letter w/ tilde. |  |
+| 04 | 🟢 | Cañon City | Colorado | 🇺🇸 | 🚧 | Letter w/ tilde. | 0:06:09 |
 | 05 | 🔵 | Crested Butte | Colorado | 🇺🇸 | ✅ | The city has a space in its name. | 00:04:15 |
 | 06 | 🔵 | Santa Rosa | New Mexico | 🇺🇸 | ✅ | The city and the state have a space in their names. | 00:02:51 |
-| 07 |  | L'Ancienne-Lorette | Québec | 🇨🇦 | 🚧 | Apostrophe, dash, accent in name. |  |
-| 08 |  | St. Louis Park | Minesota | 🇺🇸 | 🚧 | Punctuation in name. |  |
-| 09 |  | Chambéry | - | 🇫🇷 | 🚧 | Accented letter. |  |
-| 10 |  | Arcata | California | 🇺🇸 | 🚧 | Has two disconnected polygons for city boundary. |  |
+| 07 | 🔵 | L'Ancienne-Lorette | Québec | 🇨🇦 | 🚧 | Apostrophe, dash, accent in name. | 0:02:02 |
+| 08 | 🟡 | St. Louis Park | Minesota | 🇺🇸 | 🚧 | Punctuation in name. | 0:25:29 |
+| 09 | - | Chambéry | - | 🇫🇷 | ❌ | Accented letter. | - |
+| 10 | 🟡 | Arcata | California | 🇺🇸 | 🚧 | Has two disconnected polygons for city boundary. | 0:20:01 |
 
 ## Other sample cities
 
