@@ -13,7 +13,15 @@ The sizes represent the duration of the tests.
 - 🔴 XL: runs under 360 min (1/4 day)
 - 🟣 XXL: runs under 720 min (1/2 day)
 
-## Main test suite
+## Results
+
+Tests that complete receive either a valid(✅) or a failed(❌) mark, showing whether or not they completed with an acceptable delta. The tests that do not complete receive a construction(🚧) mark, depicting the fact that they are still being worked on.
+
+The results of the main test suite are stored in this repository under the directory `compare-results/<version>`. The version number is composed of 3 parts: `<year><day of the year>[.<revision>]`. The last part is optional and should be omitted if it is a zero(`0`).
+
+## Test suite
+
+### Main
 
 This is the main test suite that is used by the developers to validate the changes in a reasonable amount of time. 
 
@@ -33,12 +41,13 @@ Ideally, all the tests in this suite should be of size XS(🔵) or S(🟢).
 | 10 | 🟡 | Arcata | California | 🇺🇸 | ❌ | Has two disconnected polygons for city boundary. | 0:20:01 |
 
 _Average running time: 1:15:37_
-## Other sample cities
+
+### Other sample cities
 
 These cities are also interesting, but were removed from the main test suite due to a (very) long processing time. They will however be part of another test suite.
 
 | # | Size | City | State | Country | Compare | Reason | Duration |
 |:-:|:-:|---|---|:-:|:-:|---|---|
 | 01 | 🟣 | Washington | DC | 🇺🇸 | 🚧 | A very multi-modal city which is often recommended in PostGIS tutorials due to its completeness. Also it is not a "true" US state, therefore it is another edge case. | 13:00:00+ |
-| 02 | 🔴 | Valencia | - | 🇪🇸 | ❌ | A non-US city with a fantastic bike network. | 04:16:07 |
+| 02 | 🔴 | Valencia | - | 🇪🇸 | ✅ | A non-US city with a fantastic bike network. | 04:16:07 |
 | 03 | 🟡 | Flagstaff | Arizona | 🇺🇸 | ❌ | It was part of our initial test suite. Small enough, but quite complete. | 00:34:17 |
