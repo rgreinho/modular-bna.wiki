@@ -1,6 +1,6 @@
 Given the fact that we cannot replay the modular BNA on all the cities that currently exist in the City Ratings, we decided to look for some cities with relevant features to validate the new design/components of the modular BNA.
 
-For a city to be validated, the delta between the original BNA and the modular BNA must be lower or equal than +/-10%.
+For a city to be validated, the delta between the original BNA and the modular BNA must be lower than or equal to +/-10%.
 
 ## Sizes
 
