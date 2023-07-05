@@ -36,9 +36,7 @@ Ideally, all the tests in this suite should be of size XS(🔵) or S(🟢).
 | 05 | 🔵 | Crested Butte | Colorado | 🇺🇸 | ✅ | The city has a space in its name. | 00:04:15 |
 | 06 | 🔵 | Santa Rosa | New Mexico | 🇺🇸 | ✅ | The city and the state have a space in their names. | 00:02:51 |
 | 07 | 🔵 | L'Ancienne-Lorette | Québec | 🇨🇦 | ✅ | Apostrophe, dash, accent in name. | 0:02:02 |
-| 08 | 🟡 | St. Louis Park | Minesota | 🇺🇸 | ✅ | Punctuation in name. | 0:25:29 |
-| 09 | - | Chambéry | - | 🇫🇷 | 🚧 | Accented letter. | - |
-| 10 | 🟡 | Arcata | California | 🇺🇸 | ❌ | Has two disconnected polygons for city boundary. | 0:20:01 |
+
 
 _Average running time: 1:15:37_
 
@@ -51,3 +49,6 @@ These cities are also interesting, but were removed from the main test suite due
 | 01 | 🟣 | Washington | DC | 🇺🇸 | 🚧 | A very multi-modal city which is often recommended in PostGIS tutorials due to its completeness. Also it is not a "true" US state, therefore it is another edge case. | 13:00:00+ |
 | 02 | 🔴 | Valencia | - | 🇪🇸 | ✅ | A non-US city with a fantastic bike network. | 04:16:07 |
 | 03 | 🟡 | Flagstaff | Arizona | 🇺🇸 | ❌ | It was part of our initial test suite. Small enough, but quite complete. | 00:34:17 |
+| 04 | 🔴 | Chambéry | - | 🇫🇷 | ✅ | Accented letter. | 7:01:28 |
+| 05 | 🟡 | St. Louis Park | Minesota | 🇺🇸 | ✅ | Punctuation in name. | 0:25:29 |
+| 06 | 🟡 | Arcata | California | 🇺🇸 | ❌ | Has two disconnected polygons for city boundary. | 0:20:01 |
