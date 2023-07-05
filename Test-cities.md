@@ -39,7 +39,7 @@ Ideally, all the tests in this suite should be of size XS(🔵) or S(🟢).
 | 08 | 🟢 | Chambéry | - | 🇫🇷 | ✅ | Accented letter. | 0:15:26 |
 
 
-_Average running time: 1:15:37_
+_Average running time: 0:45:37_
 
 ### Other sample cities
 
