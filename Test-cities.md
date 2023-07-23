@@ -31,7 +31,7 @@ Ideally, all the tests in this suite should be of size XS(🔵) or S(🟢).
 |:-:|:-:|---|---|:-:|:-:|---|---|
 | 01 | 🔵 | Provincetown | Massachusetts | 🇺🇸 | ✅ | This is the US city with the highest score in the city rating. It is also small enough to run the tests in a few minutes. | 00:04:35 |
 | 02 | 🔵 | Orange | New South Wales | 🇦🇺 | ✅ | Australia has unusual ways of defining city boundaries, so alignment w/ OpenStreetMap named areas could be a challenge. | 00:04:53 |
-| 03 | 🔵 | Rehoboth Beach | Deleware | 🇺🇸 | ❌ | Contains ocean within city boundary so would interact with `water blocks` census file. | 00:02:56 |
+| 03 | 🔵 | Rehoboth Beach | Deleware | 🇺🇸 | ✅ | Contains ocean within city boundary so would interact with `water blocks` census file. | 00:02:56 |
 | 04 | 🟢 | Cañon City | Colorado | 🇺🇸 | ✅ | Letter w/ tilde. | 00:06:09 |
 | 05 | 🔵 | Crested Butte | Colorado | 🇺🇸 | ✅ | The city has a space in its name. | 00:04:15 |
 | 06 | 🔵 | Santa Rosa | New Mexico | 🇺🇸 | ✅ | The city and the state have a space in their names. | 00:02:51 |
