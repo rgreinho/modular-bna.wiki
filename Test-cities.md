@@ -42,7 +42,7 @@ Ideally, all the tests in this suite should be of size XS(🔵) or S(🟢).
 | 11 | 🟢 | Alvarado | Texas | 🇺🇸 | ✅ |  | 00:14:18 |
 | 12 | 🟡 | Arcata | California | 🇺🇸 | ✅ | Has two disconnected polygons for city boundary. | 00:17:42 |
 
-_Average running time: 0:45:37_
+_Average running time: 01:33:47_
 
 ### Other sample cities
 
