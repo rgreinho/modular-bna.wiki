@@ -37,7 +37,10 @@ Ideally, all the tests in this suite should be of size XS(🔵) or S(🟢).
 | 06 | 🔵 | Santa Rosa | New Mexico | 🇺🇸 | ✅ | The city and the state have a space in their names. | 00:02:51 |
 | 07 | 🔵 | L'Ancienne-Lorette | Québec | 🇨🇦 | ✅ | Apostrophe, dash, accent in name. | 00:02:02 |
 | 08 | 🟢 | Chambéry | - | 🇫🇷 | ✅ | Accented letter. | 00:15:26 |
-
+| 09 | 🟢 | Jackson | Wyoming | 🇺🇸 | ✅ |  | 00:05:15 |
+| 10 | 🟢 | Port Townsend | Washington | 🇺🇸 | ✅ |  | 00:15:18 |
+| 11 | 🟢 | Alvarado | Texas | 🇺🇸 | ✅ |  | 00:14:18 |
+| 12 | 🟡 | Arcata | California | 🇺🇸 | ✅ | Has two disconnected polygons for city boundary. | 00:17:42 |
 
 _Average running time: 0:45:37_
 
@@ -51,4 +54,3 @@ These cities are also interesting, but were removed from the main test suite due
 | 02 | 🔴 | Valencia | - | 🇪🇸 | ✅ | A non-US city with a fantastic bike network. | 04:16:07 |
 | 03 | 🟡 | Flagstaff | Arizona | 🇺🇸 | ❌ | It was part of our initial test suite. Small enough, but quite complete. | 00:34:17 |
 | 04 | 🟡 | St. Louis Park | Minesota | 🇺🇸 | ✅ | Punctuation in name. | 00:25:29 |
-| 05 | 🟡 | Arcata | California | 🇺🇸 | ❌ | Has two disconnected polygons for city boundary. | 00:20:01 |
