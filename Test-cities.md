@@ -36,10 +36,10 @@ Ideally, all the tests in this suite should be of size XS(🔵) or S(🟢).
 | 05 | 🔵 | Crested Butte | Colorado | 🇺🇸 | ✅ | The city has a space in its name. | 00:04:15 |
 | 06 | 🔵 | Santa Rosa | New Mexico | 🇺🇸 | ✅ | The city and the state have a space in their names. | 00:02:51 |
 | 07 | 🔵 | L'Ancienne-Lorette | Québec | 🇨🇦 | ✅ | Apostrophe, dash, accent in name. | 00:02:02 |
-| 08 | 🟢 | Chambéry | - | 🇫🇷 | ✅ | Accented letter. | 00:15:26 |
+| 08 | 🟡 | Chambéry | - | 🇫🇷 | ✅ | Accented letter. | 00:15:26 |
 | 09 | 🟢 | Jackson | Wyoming | 🇺🇸 | ✅ |  | 00:05:15 |
-| 10 | 🟢 | Port Townsend | Washington | 🇺🇸 | ✅ |  | 00:15:18 |
-| 11 | 🟢 | Alvarado | Texas | 🇺🇸 | ✅ |  | 00:14:18 |
+| 10 | 🟡 | Port Townsend | Washington | 🇺🇸 | ✅ |  | 00:15:18 |
+| 11 | 🟡 | Alvarado | Texas | 🇺🇸 | ✅ |  | 00:14:18 |
 | 12 | 🟡 | Arcata | California | 🇺🇸 | ✅ | Has two disconnected polygons for city boundary. | 00:17:42 |
 
 _Average running time: 01:33:47_
