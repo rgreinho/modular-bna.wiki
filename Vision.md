@@ -76,7 +76,7 @@
       - Server + single threaded sequential client (1000hr)
         - Server (1vCPUs/8GB) + Client (1vCPU/8GB) => $1600
       - Server + single threaded asynchronous client (5000hr)
-        - Server (4vCPUs/8GB) + Client (1vCPU/8GB) => $1600
+        - Server (4vCPUs/8GB) + Client (1vCPU/8GB) => $1400
   - SQS (producer/consumer model)
 - Research
   - Find a metric to estimate the compute time.
