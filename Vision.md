@@ -88,4 +88,5 @@
       import/export parts MUST be sequential and single threaded anyway.
     - Also this would complexify the setup a lot! (if at all possible...)
   - Analysis should be ordered from the longest to the shortest (e.g Houston to
-    Provincetown)
+    Provincetown).
+  - Make the process idempotent.
