@@ -18,7 +18,7 @@
       - For non-US cities:
         - The FIPS code is always ignored and set to `0000000`.
         - The state is optional, and useful only if there are several cities
-          with the same name in different parts of the country (it is used only
+          with the same name in different parts of the country or to retrieve a specific (sub)region (it is used only
           to retrieve the boundary file and the region file).
 - Internals
   - Reorganize the API based on what was added during the modular BNA
