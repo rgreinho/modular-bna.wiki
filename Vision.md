@@ -20,6 +20,7 @@
         - The state is optional, and useful only if there are several cities
           with the same name in different parts of the country or to retrieve a specific (sub)region (it is used only
           to retrieve the boundary file and the region file).
+    - Do we want to keep the ability to run the original BNA?
 - Internals
   - Reorganize the API based on what was added during the modular BNA
     experiment.
