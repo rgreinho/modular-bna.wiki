@@ -73,7 +73,7 @@
       - 4vCPU + 8GB of RAM -> $0.20/hr
       - 4vCPU + 16GB of RAM -> $0.24/hr
     - Estimate examples
-      - Server + single threaded sequential client (1000hr)
+      - Server + single threaded sequential client (10000hr)
         - Server (1vCPUs/8GB) + Client (1vCPU/8GB) => $1600
       - Server + single threaded asynchronous client (5000hr)
         - Server (4vCPUs/8GB) + Client (1vCPU/8GB) => $1400
