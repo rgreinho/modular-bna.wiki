@@ -83,6 +83,7 @@
     - City population seems good for a start.
     - Maybe the size of the area or the miles of roads would could be used as
       well?
+    - Or use the size of the clipped OSM file?
   - Think multithreaded for the compute part.
     - But given the BNA design, is it really useful? Knowing that the
       import/export parts MUST be sequential and single threaded anyway.
