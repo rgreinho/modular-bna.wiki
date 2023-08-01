@@ -37,9 +37,9 @@ Ideally, all the tests in this suite should be of size XS(🔵) or S(🟢).
 | 06 | 🔵 | Santa Rosa | New Mexico | 🇺🇸 | ✅ | The city and the state have a space in their names. | 00:02:51 |
 | 07 | 🔵 | L'Ancienne-Lorette | Québec | 🇨🇦 | ✅ | Apostrophe, dash, accent in name. | 00:02:02 |
 | 08 | 🟡 | Chambéry | - | 🇫🇷 | ✅ | Accented letter. | 00:15:26 |
-| 09 | 🟢 | Jackson | Wyoming | 🇺🇸 | ✅ |  | 00:05:15 |
-| 10 | 🟡 | Port Townsend | Washington | 🇺🇸 | ✅ |  | 00:15:18 |
-| 11 | 🟢 | Alvarado | Texas | 🇺🇸 | ✅ |  | 00:14:18 |
+| 09 | 🟢 | Jackson | Wyoming | 🇺🇸 | ✅ | Local speed default of 25 mph that is different from the state's (30 mph) | 00:05:15 |
+| 10 | 🟡 | Port Townsend | Washington | 🇺🇸 | ✅ | Water and coastline within the city boundary | 00:15:18 |
+| 11 | 🟢 | Alvarado | Texas | 🇺🇸 | ✅ | Two distinct polygons forming the city boundary | 00:14:18 |
 | 12 | 🟡 | Arcata | California | 🇺🇸 | ✅ | Has two disconnected polygons for city boundary. | 00:17:42 |
 
 _Average running time: 01:33:47_
